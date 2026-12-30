@@ -30,11 +30,10 @@ export const WEDDING = {
   closingMessage:
     "Come share our joy, laughter and happiness as we begin this wonderful journey together.",
   /**
-   * LIVESTREAM: no URL has been supplied yet.
-   * Paste the real livestream link here (e.g. "https://youtube.com/live/...").
+   * LIVESTREAM: YouTube Live link for remote guests.
    * While empty, the "Watch Live Wedding" button shows a placeholder notice.
    */
-  livestreamUrl: "" as string,
+  livestreamUrl: "https://www.youtube.com/live/2VowH1G5Xe8" as string,
   livestreamNotice: "Livestream will be available 3 days before wedding",
   music: {
     src: "/wedding-song.mp3",
